@@ -22,6 +22,22 @@ a{color:#2563eb}
 .points li{margin-bottom:10px;padding-left:28px;position:relative}
 .points i{position:absolute;left:0;top:6px;color:#16a34a}
 .points .fa-triangle-exclamation{color:#d97706}
+.coffee{max-width:1100px;margin:80px auto;padding:0 24px}
+.coffee h2{font-size:1.9rem;margin-bottom:8px}
+.lead{color:#475569;margin-bottom:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;overflow:hidden;box-shadow:0 6px 16px rgba(15,23,42,.08)}
+.card img{width:100%;height:190px;object-fit:cover;display:block}
+.card h3{padding:14px 18px 4px;font-size:1.1rem}
+.card h3 i{color:#92400e;margin-right:6px}
+.card p{padding:0 18px 18px;font-size:.95rem;color:#475569}
+.taste{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.taste .wide{width:100%;border-radius:16px;box-shadow:0 12px 30px rgba(15,23,42,.25)}
+.taste-list{list-style:none;margin-top:8px}
+.taste-list li{display:flex;gap:14px;margin-bottom:14px}
+.taste-list li>i{flex:0 0 40px;height:40px;border-radius:50%;background:#fef3c7;color:#92400e;display:flex;align-items:center;justify-content:center}
+.taste-list strong{display:block}
+.taste-list span{color:#475569;font-size:.95rem}
 .refs{max-width:1100px;margin:80px auto;padding:32px 24px;background:#fff;border-radius:16px;border:1px solid #e2e8f0}
 .refs h2{margin-bottom:16px}
 .refs ul{list-style:none}
@@ -30,7 +46,7 @@ a{color:#2563eb}
 .note{margin-top:18px;font-size:.9rem;color:#64748b}
 footer{text-align:center;padding:30px;color:#64748b;border-top:1px solid #e2e8f0}
 @media(max-width:800px){
-.topic{grid-template-columns:1fr;gap:24px}
+.topic,.taste{grid-template-columns:1fr;gap:24px}
 .topic.reverse img{order:0}
 .hero h1{font-size:2rem}
 .nav ul{display:none}
