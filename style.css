@@ -1,0 +1,37 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;color:#1e293b;background:#f8fafc;line-height:1.75}
+a{color:#2563eb}
+.hero{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;padding-bottom:90px}
+.nav{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:22px 24px}
+.logo{font-weight:700;font-size:1.2rem}
+.nav ul{display:flex;gap:24px;list-style:none}
+.nav a{color:#cbd5e1;text-decoration:none}
+.nav a:hover{color:#fff}
+.hero-body{max-width:1100px;margin:70px auto 0;padding:0 24px}
+.hero h1{font-size:2.8rem;line-height:1.25;margin-bottom:18px}
+.hero p{max-width:600px;color:#cbd5e1;font-size:1.1rem;margin-bottom:28px}
+.btn{display:inline-block;background:#38bdf8;color:#0f172a;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none}
+.btn:hover{background:#7dd3fc}
+.topic{max-width:1100px;margin:80px auto;padding:0 24px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.topic.reverse img{order:2}
+.topic img{width:100%;border-radius:16px;box-shadow:0 12px 30px rgba(15,23,42,.25)}
+.tag{display:inline-block;background:#e0f2fe;color:#0369a1;padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:700;margin-bottom:12px}
+.topic h2{font-size:1.9rem;margin-bottom:14px}
+.points{list-style:none;margin-top:16px}
+.points li{margin-bottom:10px;padding-left:28px;position:relative}
+.points i{position:absolute;left:0;top:6px;color:#16a34a}
+.points .fa-triangle-exclamation{color:#d97706}
+.refs{max-width:1100px;margin:80px auto;padding:32px 24px;background:#fff;border-radius:16px;border:1px solid #e2e8f0}
+.refs h2{margin-bottom:16px}
+.refs ul{list-style:none}
+.refs li{margin-bottom:8px}
+.refs li i{color:#64748b;margin-right:6px}
+.note{margin-top:18px;font-size:.9rem;color:#64748b}
+footer{text-align:center;padding:30px;color:#64748b;border-top:1px solid #e2e8f0}
+@media(max-width:800px){
+.topic{grid-template-columns:1fr;gap:24px}
+.topic.reverse img{order:0}
+.hero h1{font-size:2rem}
+.nav ul{display:none}
+}
